@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phishing Awareness Training — CodeAlpha</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --accent: #38bdf8;
+      --danger: #f87171;
+      --success: #4ade80;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #0284c7, #1e3a8a);
+      padding: 2.5rem 1.5rem;
+      text-align: center;
+    }
+    header h1 { margin: 0 0 0.5rem; font-size: 2rem; }
+    header p { margin: 0; color: #e0f2fe; }
+    .container { max-width: 900px; margin: 2rem auto; padding: 0 1.2rem; }
+    .card {
+      background: var(--card);
+      border-radius: 10px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      border: 1px solid #334155;
+    }
+    h2 { color: var(--accent); margin-top: 0; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+    }
+    .tactic-box {
+      background: #0f172a;
+      padding: 1rem;
+      border-left: 4px solid var(--accent);
+      border-radius: 6px;
+    }
+    .email-mockup {
+      background: #ffffff;
+      color: #1e293b;
+      padding: 1.2rem;
+      border-radius: 8px;
+      font-family: Arial, sans-serif;
+      border-top: 6px solid var(--danger);
+    }
+    .red-flag {
+      background: #fee2e2;
+      color: #991b1b;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-weight: bold;
+    }
+    .quiz-item { margin-bottom: 1.2rem; padding-bottom: 1rem; border-bottom: 1px solid #334155; }
+    label { display: block; margin: 0.4rem 0; cursor: pointer; }
+    button {
+      background: var(--accent);
+      color: #0f172a;
+      border: none;
+      padding: 0.75rem 1.5rem;
+      font-size: 1rem;
+      font-weight: bold;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    button:hover { opacity: 0.9; }
+    #result { margin-top: 1rem; font-weight: bold; font-size: 1.1rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Phishing Awareness & Social Engineering Training</h1>
+    <p>Cyber Security Internship — Interactive Security Module</p>
+  </header>
+
+  <div class="container">
+    <!-- Section 1: What is Phishing -->
+    <div class="card">
+      <h2>1. What is Phishing?</h2>
+      <p>
+        <strong>Phishing</strong> is a cyberattack where threat actors disguise themselves as trustworthy entities (banks, IT support, HR, or delivery services) via email, SMS (<em>Smishing</em>), or voice calls (<em>Vishing</em>) to trick victims into revealing passwords, credit card numbers, or installing malware.
+      </p>
+    </div>
+
+    <!-- Section 2: Social Engineering Tactics -->
+    <div class="card">
+      <h2>2. Common Social Engineering Tactics</h2>
+      <div class="grid">
+        <div class="tactic-box">
+          <strong>Urgency & Fear</strong>
+          <p>Claims like <em>"Your account will be suspended in 2 hours!"</em> force quick, emotional decisions without critical thinking.</p>
+        </div>
+        <div class="tactic-box">
+          <strong>Authority Impersonation</strong>
+          <p>Posing as the CEO, IT Helpdesk, or Government tax authorities to intimidate employees into compliance.</p>
+        </div>
+        <div class="tactic-box">
+          <strong>Greed & Curiosity</strong>
+          <p>Offering fake lottery wins, free gift cards, or confidential salary spreadsheets to entice clicks.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 3: Real-World Email Breakdown -->
+    <div class="card">
+      <h2>3. Anatomy of a Phishing Email (Spot the Red Flags)</h2>
+      <div class="email-mockup">
+        <p><strong>From:</strong> Microsoft Security Team &lt;<span class="red-flag">support@micros0ft-verify-alert.com</span>&gt;</p>
+        <p><strong>Subject:</strong> <span class="red-flag">URGENT: Unusual Sign-in Activity Detected!</span></p>
+        <hr />
+        <p><span class="red-flag">Dear Valued Customer,</span></p>
+        <p>We detected an unauthorized login attempt from Moscow, Russia. Your Office 365 account will be <strong>permanently deleted within 4 hours</strong> unless you verify your credentials immediately.</p>
+        <p><a href="#" onclick="return false;" style="color:#dc2626; font-weight:bold;">[Click Here to Verify Account]</a> <span class="red-flag">(Hover URL: http://bit.ly/3xFakeLogin)</span></p>
+        <p>Regards,<br />IT Security Desk</p>
+      </div>
+      <ul>
+        <li><strong>Spoofed Domain:</strong> Uses <code>micros0ft-verify-alert.com</code> (zero instead of 'o') instead of <code>microsoft.com</code>.</li>
+        <li><strong>Generic Greeting:</strong> Legitimate providers usually address you by your registered name.</li>
+        <li><strong>Mismatched Link:</strong> Shortened or external URLs masking the real destination.</li>
+      </ul>
+    </div>
+
+    <!-- Section 4: Best Practices -->
+    <div class="card">
+      <h2>4. Best Practices to Stay Protected</h2>
+      <ul>
+        <li><strong>Hover Before Clicking:</strong> Always preview the actual URL before clicking any link.</li>
+        <li><strong>Enable Multi-Factor Authentication (MFA):</strong> Even if a password is stolen, MFA blocks unauthorized logins.</li>
+        <li><strong>Verify Out-of-Band:</strong> If your "CEO" or "Bank" requests urgent wire transfers or OTPs, call them using an official, known phone number.</li>
+        <li><strong>Inspect Attachments:</strong> Never enable macros on unexpected <code>.docm</code>, <code>.xlsm</code>, or <code>.zip</code> files.</li>
+      </ul>
+    </div>
+
+    <!-- Section 5: Interactive Quiz -->
+    <div class="card">
+      <h2>5. Knowledge Check Quiz</h2>
+      <form id="quizForm">
+        <div class="quiz-item">
+          <p><strong>Q1. You receive an email from <code>admin@paypa1-support.com</code> asking you to reset your password immediately. What is the clearest indicator of phishing?</strong></p>
+          <label><input type="radio" name="q1" value="a" /> It asks you to reset a password</label>
+          <label><input type="radio" name="q1" value="b" /> Typosquatting in the sender domain ("paypa1" with a number 1)</label>
+          <label><input type="radio" name="q1" value="c" /> It was sent during business hours</label>
+        </div>
+
+        <div class="quiz-item">
+          <p><strong>Q2. What is "Spear Phishing"?</strong></p>
+          <label><input type="radio" name="q2" value="a" /> Sending millions of generic spam emails randomly</label>
+          <label><input type="radio" name="q2" value="b" /> A targeted phishing attack customized for a specific individual or organization</label>
+          <label><input type="radio" name="q2" value="c" /> Phishing conducted strictly over phone calls</label>
+        </div>
+
+        <div class="quiz-item">
+          <p><strong>Q3. Which security control best protects an account even if an employee accidentally enters their password on a fake login page?</strong></p>
+          <label><input type="radio" name="q3" value="a" /> Clearing browser cookies</label>
+          <label><input type="radio" name="q3" value="b" /> Using Dark Mode</label>
+          <label><input type="radio" name="q3" value="c" /> Hardware/App-based Multi-Factor Authentication (MFA)</label>
+        </div>
+
+        <button type="button" onclick="gradeQuiz()">Submit Quiz</button>
+        <div id="result"></div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    function gradeQuiz() {
+      const answers = { q1: 'b', q2: 'b', q3: 'c' };
+      let score = 0;
+      for (let q in answers) {
+        const selected = document.querySelector(`input[name="${q}"]:checked`);
+        if (selected && selected.value === answers[q]) score++;
+      }
+      const res = document.getElementById('result');
+      res.style.color = score === 3 ? '#4ade80' : '#f87171';
+      res.textContent = `You scored ${score} out of 3! ${score === 3 ? 'Great job spotting phishing threats!' : 'Review the red flags above and try again.'}`;
+    }
+  </script>
+</body>
+</html>
